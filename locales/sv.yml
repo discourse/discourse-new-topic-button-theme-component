@@ -5,3 +5,12 @@
 # https://translate.discourse.org/
 
 sv:
+  button_disabled_tooltip: Du har inte behörighet att skapa ämnen här.
+  theme_metadata:
+    settings:
+      new_topic_button_icon: Välj en ikon för knappen. Du kan använda valfritt namn på en kostnadsfri ikon från FontAwesome 5, till exempel <code>music</code> eller <code>star</code>.
+      show_button_text: Visa en textetikett på knappen. Inaktivera inställningen om bara ikonen ska visas.
+      new_topic_button_text: Egen knapptext. Lämna fältet tomt om du vill använda standardtexten från Discourse för ”Nytt ämne”, översatt till besökarens språk.
+      new_topic_button_title: Ange texten som ska visas när någon håller pekaren över knappen. Lämna fältet tomt om verktygstipset ska använda knappens text
+      hide_default_button: Dölj standardknappen ”Nytt ämne” i ämneslistorna?
+      show_to_anon: Visa knappen för utloggade besökare och skicka dem till inloggning när de klickar på den
